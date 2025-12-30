@@ -1,0 +1,45 @@
+.footer-section {
+  font-size: 14px;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+  cursor: pointer;
+  color: #555;
+}
+
+.footer-links li:hover {
+  color: red;
+}
+
+.footer-section i {
+  font-size: 18px;
+  cursor: pointer;
+  color: #555;
+}
+
+.footer-section i:hover {
+  color: red;
+}
+
+.footer-bottom {
+  background: red;
+  font-size: 19px;
+}
+.newsletter-group .newsletter-input {
+  border-top-left-radius: 30px;
+  border-bottom-left-radius: 30px;
+  font-size: 13px;
+}
+
+.newsletter-group .newsletter-btn {
+  border-top-right-radius: 30px;
+  border-bottom-right-radius: 30px;
+  padding: 0 20px;
+  font-size: 13px;
+}
+
+/* Remove gap line between input & button */
+.newsletter-group .form-control:focus {
+  box-shadow: none;
+}
